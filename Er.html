@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>Erthy ID</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="card">
+
+  <!-- الجهة اليسار -->
+<div class="left">
+
+  <div class="logo">
+    <img src="logo.png" alt="logo">
+    <div>
+      <h3>Erthy</h3>
+      <p>passport</p>
+    </div>
+  </div>
+
+  <div class="info">
+    <p><strong>name/الاسم:</strong> صرح</p>
+    <p><strong>ID:</strong> ER-0000</p>
+    <p><strong>Rank/الرتبة:</strong> مؤسس</p>
+    <p><strong>join date/الانضمام:</strong> 01/02/2026</p>
+    <p class="skills"><strong>Skills/المهارات:</strong></p>
+  </div>
+
+</div>
+
+<div class="right">
+  <div id="qrcode"></div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+<script>
+new QRCode(document.getElementById("qrcode"), {
+  text: window.location.href, // يفتح نفس الصفحة
+  width: 120,
+  height: 120
+});
+</script>
+</body>
+</html>

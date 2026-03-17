@@ -1,0 +1,76 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #F2EDD0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.card {
+  width: 900px;
+  height: 450px;
+  display: flex;
+  background: #F2EDD0;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+/* اليسار */
+.left {
+  flex: 2;
+  padding: 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* يوسّط المعلومات */
+}
+
+/* النصوص */
+.info p {
+  font-size: 22px; /* كبرنا الخط */
+  margin: 20px 0;
+  color: #1e1e3f;
+}
+
+/* اليمين */
+.right {
+  flex: 1;
+  background: #f04a1d;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#qrcode {
+  background: white;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.skills {
+  font-size: 22px;
+  margin-top: 20px;
+  color: #1e1e3f; /* نفس لون النص */
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.logo img {
+  width: 50px; /* الحجم المثالي */
+  height: auto;
+}
+
+.logo h3 {
+  margin: 0;
+  color: #1e1e3f;
+}
+
+.logo p {
+  margin: 0;
+  font-size: 12px;
+  color: #1e1e3f;
+}
